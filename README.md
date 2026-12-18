@@ -1,3 +1,12 @@
+
+<p align="center">
+  <img src="docs/logo.svg" width="360" alt="AdaptiveAI Finance Controller Logo" />
+</p>
+
+[Equibles](https://equibles.com): stock market data API
+
+# AdaptiveAI Finance Controller
+
 <p align="center">
   <img src="docs/logo.svg" width="360" alt="AdaptiveAI Finance Controller Logo" />
 </p>
